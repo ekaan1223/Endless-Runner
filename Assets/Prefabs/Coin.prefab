@@ -42,7 +42,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1079569714648118059}
   - component: {fileID: 6068815825191407535}
-  - component: {fileID: -3911747942763074904}
+  - component: {fileID: 206870165576315815}
   m_Layer: 0
   m_Name: Coin
   m_TagString: Untagged
@@ -87,7 +87,7 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.4565548
   m_Center: {x: 0.01, y: 0.48000002, z: 0.0062021613}
---- !u!114 &-3911747942763074904
+--- !u!114 &206870165576315815
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -96,9 +96,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5137178904892663703}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0d6badcfe0d8ea64ba4b0ff0851d08e4, type: 3}
+  m_Script: {fileID: 11500000, guid: 2a62f8af0afffac419e96c86c79fa125, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Pickup
+  m_EditorClassIdentifier: Assembly-CSharp::Coin
+  rotationSpeed: 100
+  value: 100
 --- !u!1001 &1764297343701031751
 PrefabInstance:
   m_ObjectHideFlags: 0

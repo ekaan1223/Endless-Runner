@@ -132,7 +132,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2517856917370327052}
   - component: {fileID: -7027173870196462655}
-  - component: {fileID: -7359236555662752348}
+  - component: {fileID: 7975604018658289426}
   m_Layer: 0
   m_Name: Apple
   m_TagString: Untagged
@@ -177,15 +177,17 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.14059624
   m_Center: {x: 0, y: 0.1129297, z: 0}
---- !u!114 &-7359236555662752348
+--- !u!114 &7975604018658289426
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7512581861316740569}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0d6badcfe0d8ea64ba4b0ff0851d08e4, type: 3}
+  m_Script: {fileID: 11500000, guid: 89af7c2af40021043a510cb4eeec9da0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Pickup
+  m_EditorClassIdentifier: Assembly-CSharp::Apple
+  rotationSpeed: 100
+  value: -200

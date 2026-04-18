@@ -1,26 +1,28 @@
 using UnityEngine;
 
-public class Pickup : MonoBehaviour
+public abstract class PickUp : MonoBehaviour
 {
     const string playerString = "Player";
+    [SerializeField] float rotationSpeed = 100f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        transform.Rotate(0f, rotationSpeed * Time.deltaTime, 0f);
     }
-
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (other.gameObject.CompareTag(playerString))
         {
-            Debug.Log(other.gameObject.name);
+            OnPick();
             Destroy(gameObject);
+
         }
     }
+    protected abstract void OnPick();
 }

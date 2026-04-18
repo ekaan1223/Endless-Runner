@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 049978d2327a2d942befbb82e246d31d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - timerText: {instanceID: 0}
+  - gameOverText: {fileID: 8845316389857942961, guid: 05cdb1b6b8d33be4fb5605e1f9364676, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
